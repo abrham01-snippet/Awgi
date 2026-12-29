@@ -1,7 +1,7 @@
 # Awgi: Requirements
 
 ## Purpose
-Awgi (Personal AI) is a study assistant that helps university students understand and remember the topics they have covered, using their own files.
+Awgi is a study assistant that helps university students understand and remember the topics they have covered, using their own files.
 
 ## Users
 University students (version 1).
