@@ -1,7 +1,7 @@
-# P-AI: Requirements
+# Awgi: Requirements
 
 ## Purpose
-P-AI (Personal AI) is a study assistant that helps university students understand and remember the topics they have covered, using their own files.
+Awgi (Personal AI) is a study assistant that helps university students understand and remember the topics they have covered, using their own files.
 
 ## Users
 University students (version 1).
@@ -12,10 +12,10 @@ University students (version 1).
 3. A file is uploaded once and used by both Explain and Dialog modes.
 4. A user can see whether a file is processing, ready or failed.
 5. **Explain mode:** the user asks questions and gets explanations based on the subject's files, with page numbers.
-6. **Dialog mode:** a separate tab where P-AI starts the conversation, asks questions, checks and corrects answers, and gives hints.
+6. **Dialog mode:** a separate tab where Awgi starts the conversation, asks questions, checks and corrects answers, and gives hints.
 7. A user can leave a dialog and resume it later.
 8. A dialog ends with a report of strong and weak areas.
-9. P-AI saves progress per concept across sessions.
+9. Awgi saves progress per concept across sessions.
 10. The user is told when a request fails or the Gemini limit is reached.
 
 ## Non-functional requirements

@@ -1,4 +1,4 @@
-# P-AI: Dialog Workflow
+# Awgi: Dialog Workflow
 
 ## Flow
 ```mermaid
