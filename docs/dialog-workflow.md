@@ -32,13 +32,11 @@ The backend sends the concept, relevant file chunks, recent messages and the ans
 
 ```json
 {
-  "score": 2,
   "understood": false,
   "feedback": "You are right that await pauses the function, but the server keeps running.",
   "next_question": "What can the server do while it waits?"
 }
 ```
-Score: 0 (no understanding) to 4 (can explain and apply it).
 
 If the concept is finished, the backend uses `feedback` and asks Gemini for the next concept's question in the same request.
 
