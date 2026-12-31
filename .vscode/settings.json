@@ -9,7 +9,7 @@
   "editor.acceptSuggestionOnEnter": "off",
   "editor.wordBasedSuggestions": "off",
   "editor.parameterHints.enabled": false,
-  "editor.hover.enabled": false,
+  "editor.hover.enabled": "off",
   "editor.snippetSuggestions": "none",
   "javascript.suggest.enabled": false,
   "typescript.suggest.enabled": false,

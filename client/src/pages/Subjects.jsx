@@ -1,5 +1,5 @@
 import { useState } from 'react';
-
+import SubjectCard from '../components/SubjectCard.jsx';
 const initialSubjects = [
   { id: '1', title: 'Database', createdAt: '2026-12-30T09:00:00Z' },
   { id: '2', title: 'BPM', createdAt: '2026-12-30T09:05:00Z' },
@@ -38,15 +38,16 @@ function Subjects() {
       </form>
 
       <ul className="list-group">
-        {subjects.map((subject) => (
-          <li key={subject.id} className="list-group-item d-flex justify-content-between align-items-center">
-            {subject.title}
-            <button className="btn btn-sm btn-outline-danger" onClick={() => handleDelete(subject.id)}>
-              Delete
-            </button>
-          </li>
-        ))}
-      </ul>
+  {subjects.map((subject) => (
+    <SubjectCard
+      key={subject.id}
+      id={subject.id}
+      title={subject.title}
+      date={subject.createdAt}
+      onDelete={handleDelete}
+    />
+  ))}
+</ul>
     </div>
   );
 }

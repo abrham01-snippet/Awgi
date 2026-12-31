@@ -1,14 +1,15 @@
 import { useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 
 function Login() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+ const navigate = useNavigate();
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    console.log('Logging in with:', { email, password });
-  };
+const handleSubmit = (e) => {
+  e.preventDefault();
+  navigate('/subjects');
+};
 
   return (
     <div className="container mt-5" style={{ maxWidth: '400px' }}>
@@ -24,8 +25,7 @@ function Login() {
           <input type="password" id="password" className="form-control"
             value={password} onChange={(e) => setPassword(e.target.value)} required />
         </div>
-        <button type="submit" className="btn btn-primary w-100">Sign In</button>
-      </form>
+<button type="submit" className="btn btn-primary w-100">Sign In</button>      </form>
       <p className="mt-3">No account? <Link to="/register">Sign up</Link></p>
     </div>
   );
