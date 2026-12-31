@@ -2,6 +2,7 @@ import { Routes, Route, Navigate } from 'react-router'
 import Login from './pages/Login.jsx'
 import Register from './pages/Register.jsx'
 import Subjects from './pages/Subjects.jsx'
+import SubjectDetail from './pages/SubjectDetail.jsx'
 
 function App() {
   return (
