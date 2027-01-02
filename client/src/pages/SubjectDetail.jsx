@@ -1,9 +1,14 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router';
 import FileList from '../components/FileList.jsx';
-
+import ProgressList from '../components/ProgressList.jsx';
 const initialFiles = [
   { id: 'f1', name: 'chapter1.pdf', status: 'ready' },
+];
+
+const progress = [
+  { conceptId: 'c1', name: 'Primary keys', level: 'good' },
+  { conceptId: 'c2', name: 'Normalization', level: 'needs_work' },
 ];
 
 function SubjectDetail() {
@@ -31,6 +36,7 @@ function SubjectDetail() {
         className="form-control mb-3" onChange={handleFileChange} />
 
       <FileList files={files} />
+      <ProgressList progress = {progress}/>
     </div>
   );
 }
