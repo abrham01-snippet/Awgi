@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, useParams } from 'react-router';
 import MessageList from '../components/MessageList.jsx';
 import MessageInput from '../components/MessageInput.jsx';
-
+import DialogReport from '../components/DialogReport.jsx';
 const questions = [
   { text: 'What is a database?', hint: 'Think about organized storage.' },
   { text: 'What is a primary key?', hint: 'It identifies something.' },
@@ -53,8 +53,9 @@ function Dialog() {
         </>
       )}
 
-      {isFinished && <div className="alert alert-info">Dialog ended.</div>}
-    </div>
+{isFinished && (
+  <DialogReport strengths={['Primary keys']} weaknesses={['Normalization']} />
+)}    </div>
   );
 }
 
