@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router';
-import FileList from '../components/FileList.jsx'
-
+import FileList from '../components/FileList.jsx';
 
 const initialFiles = [
   { id: 'f1', name: 'chapter1.pdf', status: 'ready' },
@@ -10,7 +9,6 @@ const initialFiles = [
 function SubjectDetail() {
   const { subjectId } = useParams();
   const [files, setFiles] = useState(initialFiles);
-
 
   const handleFileChange = (e) => {
     const file = e.target.files[0];
@@ -24,12 +22,15 @@ function SubjectDetail() {
     <div className="container mt-5" style={{ maxWidth: '600px' }}>
       <Link to="/subjects">← Back to subjects</Link>
       <h2 className="my-3">Subject {subjectId}</h2>
+      <Link to={`/subjects/${subjectId}/explain`} className="btn btn-outline-primary mb-3">
+        Explain
+      </Link>
 
       <label htmlFor="file" className="form-label">Upload a PDF</label>
       <input type="file" id="file" accept="application/pdf"
         className="form-control mb-3" onChange={handleFileChange} />
 
-<FileList files = {files}/>      
+      <FileList files={files} />
     </div>
   );
 }
