@@ -25,7 +25,7 @@ function SubjectDetail() {
       <Link to={`/subjects/${subjectId}/explain`} className="btn btn-outline-primary mb-3">
         Explain
       </Link>
-
+<Link to={`/subjects/${subjectId}/dialog`} className="btn btn-primary mb-3 ms-2">Dialog</Link>
       <label htmlFor="file" className="form-label">Upload a PDF</label>
       <input type="file" id="file" accept="application/pdf"
         className="form-control mb-3" onChange={handleFileChange} />

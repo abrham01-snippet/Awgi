@@ -4,6 +4,7 @@ import Register from './pages/Register.jsx'
 import Subjects from './pages/Subjects.jsx'
 import SubjectDetail from './pages/SubjectDetail.jsx'
 import Explain from './pages/Explain.jsx'
+import Dialog from './pages/Dialog.jsx'
 
 function App() {
   return (
@@ -14,6 +15,8 @@ function App() {
       <Route path="/subjects" element={<Subjects />} />
       <Route path="/subjects/:subjectId" element={<SubjectDetail />} />
       <Route path= "/subjects/:subjectId/explain" element = {<Explain/>}/>
+      <Route path= "/subjects/:subjectId/Dialog" element = {<Dialog/>}/>
+
     </Routes>
   )
 }
