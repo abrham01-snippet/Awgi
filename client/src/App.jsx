@@ -11,6 +11,7 @@ function App() {
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
       <Route path="/subjects" element={<Subjects />} />
+      <Route path="/subjects/:subjectId" element={<SubjectDetail />} />
     </Routes>
   )
 }

@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router';
+import FileList from '../components/FileList.jsx'
+
 
 const initialFiles = [
   { id: 'f1', name: 'chapter1.pdf', status: 'ready' },
@@ -8,6 +10,7 @@ const initialFiles = [
 function SubjectDetail() {
   const { subjectId } = useParams();
   const [files, setFiles] = useState(initialFiles);
+
 
   const handleFileChange = (e) => {
     const file = e.target.files[0];
@@ -26,14 +29,7 @@ function SubjectDetail() {
       <input type="file" id="file" accept="application/pdf"
         className="form-control mb-3" onChange={handleFileChange} />
 
-      <ul className="list-group">
-        {files.map((file) => (
-          <li key={file.id} className="list-group-item d-flex justify-content-between">
-            {file.name}
-            <span className="badge text-bg-secondary">{file.status}</span>
-          </li>
-        ))}
-      </ul>
+<FileList files = {files}/>      
     </div>
   );
 }
